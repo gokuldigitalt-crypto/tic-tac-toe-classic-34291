@@ -1,49 +1,54 @@
-# lightningjs
+# Tic Tac Toe - LightningJS (Blits)
 
-### lightningjs
+A modern, responsive Tic Tac Toe built with LightningJS (Blits) for the web. Features Player vs Player and Player vs Computer modes, Ocean Professional theme, keyboard navigation, and simple AI.
 
+## Run
 
-Welcome to the _lightningjs_ Lightning 3 Blits App!
+1. npm install
+2. npm run dev
+3. Open the app at http://localhost:3000
 
-### Getting started
+No environment variables required.
 
-Follow the steps below to get your Lightning 3 Blits App up and running in no time.
+## Features
 
-#### IDE setup
+- Centered 3x3 board that stays square and responsive
+- Ocean Professional theme (primary #2563EB, secondary/success #F59E0B, error #EF4444, background #f9fafb, surface #ffffff, text #111827)
+- PvP and Computer modes, switchable via the controls panel
+- New Game button resets the board (alternates starting player)
+- Prevents overwriting occupied cells
+- Detects win and draw, displays result/status
+- Simple AI:
+  - Win if possible, otherwise block opponent
+  - Otherwise choose center, then corners, then sides
+- Keyboard support: arrow keys move focus across cells, Enter selects, Back starts a new round
+- Subtle rounded corners and card-like surfaces
 
-It is highly recommended to install the Blits [VS-code extension](https://marketplace.visualstudio.com/items?itemName=LightningJS.lightning-blits) which will give you template highlighting and improved autocompletion.
+## Files
 
-#### Project setup
+- index.html (HTML host page)
+- src/index.js (Blits.Launch entrypoint)
+- src/App.js (application root, game state, AI, UI)
+- src/components/Board.js (3x3 layout and focus handling)
+- src/components/Cell.js (cell rendering and selection)
+- src/styles/theme.css (theme variables for the HTML wrapper)
 
-Run the following command to install the dependencies of your App:
+## Notes
 
-```sh
-npm install
-```
+- LightningJS renders via WebGL. Styling is defined in component attributes, not via DOM/CSS. The CSS file is for page background and theme variables only.
+- The app uses a single Application root without external services or environment variables.
 
-#### Build and run in development mode
+## Acceptance Criteria Mapping
 
-Run your App in development mode:
+- Launches on port 3000 with centered board, title, status, and controls (vite dev server).
+- PvP/Computer selection via toggle chip; New Game resets.
+- Alternating X/O turns; AI moves automatically when selected.
+- Win/draw detection and result display.
+- Theme colors and modern rounded/surface style used throughout.
+- Board is responsive and centered; keyboard accessible.
 
-```sh
-npm run dev
-```
+## Resources
 
-This command uses Vite to fire up a local server, with Hot Reloading support. Visit the provided link in your web browser to see the App in action.
-
-#### Build the App for production
-
-Create an optimized and minified version of your App:
-
-```sh
-npm run build
-```
-
-This will create a production version of the app in the `dist` folder.
-
-
-### Resources
-
-- [Blits documentation](https://lightningjs.io/v3-docs/blits/getting_started/intro.html) - official documentation
-- [Blits Example App](https://blits-demo.lightningjs.io/?source=true) - a great reference to learn by example
-- [Blits Components](https://lightningjs.io/blits-components.html) - off-the-shelf, basic and performant reference components
+- Blits documentation: https://lightningjs.io/v3-docs/blits/getting_started/intro.html
+- Blits Example App: https://blits-demo.lightningjs.io/?source=true
+- Blits Components: https://lightningjs.io/blits-components.html

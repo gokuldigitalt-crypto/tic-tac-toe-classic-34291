@@ -1,0 +1,26 @@
+:root {
+  --color-primary: #2563EB;
+  --color-secondary: #F59E0B;
+  --color-success: #F59E0B;
+  --color-error: #EF4444;
+  --color-background: #f9fafb;
+  --color-surface: #ffffff;
+  --color-text: #111827;
+
+  --shadow-soft: 0 8px 24px rgba(17, 24, 39, 0.08);
+  --radius-md: 16px;
+  --radius-sm: 10px;
+  --transition-fast: 160ms ease;
+  --transition-med: 240ms ease;
+}
+
+/* These CSS variables are provided for potential HTML wrapper usage only.
+   LightningJS renders via WebGL; styling is controlled in code using these color values. */
+html, body, #app {
+  margin: 0;
+  padding: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  height: 100%;
+}
